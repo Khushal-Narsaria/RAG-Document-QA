@@ -1,4 +1,8 @@
-# RAG Document QA
+# Document QA with cited answers
+
+[**Open the workspace ↗**](https://khushal-narsaria.github.io/RAG-Document-QA/) · [Run it](#run-it) · [Pipeline](#pipeline) · [Portfolio](https://khushal-narsaria.github.io/)
+
+Load the sample documents and try the reading-room question. The workspace shows which passage triggered an injection warning and what evidence remains available for an answer.
 
 ![tests](https://github.com/Khushal-Narsaria/RAG-Document-QA/actions/workflows/ci.yml/badge.svg)
 ![python](https://img.shields.io/badge/python-3.12-blue)
@@ -11,6 +15,8 @@ Question answering over documents, built as a measured pipeline: chunking, embed
 **Pages demo (static):** https://khushal-narsaria.github.io/RAG-Document-QA/ · **Live service:** run it locally or deploy the included `render.yaml` (see [Live service](#live-service)).
 
 ![Workspace: cited answer, injection badge and the evidence behind it](docs/screenshots/live-desktop.png)
+
+[![Retrieval performance and chunk sizes](docs/img/evaluation.png)](https://khushal-narsaria.github.io/RAG-Document-QA/#retrieval)
 
 ## Live service
 
