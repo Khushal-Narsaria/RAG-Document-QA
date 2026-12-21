@@ -265,3 +265,26 @@ section > form.ask { margin-top: 16px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+.top{align-items:flex-start;gap:16px;padding-block:12px 8px}
+.top>div:first-child{flex:1 1 460px;min-width:0}
+.top .edition{font:600 11px/1.5 system-ui,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--ink2);margin:0 0 8px}
+.top h1{letter-spacing:-.035em;line-height:1.2;margin:0 0 8px}
+.lede{font-size:15px;line-height:1.6;max-width:74ch}
+.actions{flex-wrap:wrap;gap:8px}
+.tabs{scrollbar-width:thin;max-width:100%;overflow-x:auto;padding-block:6px}
+.tabs button{min-height:40px;white-space:nowrap;padding-inline:14px}
+button,select,input{font:inherit}
+.card,.tile,.grid>*{min-width:0}
+th,td,.value{font-variant-numeric:tabular-nums}
+tbody tr:hover{background:var(--wash)}
+:focus-visible{outline:3px solid var(--series-1);outline-offset:2px}
+@media(max-width:600px){.wrap{padding-inline:14px}.top .lede{font-size:14px}.tabs{margin-top:10px}.tabs button{padding-inline:10px}.top .actions{margin:0}input,textarea,select{font-size:16px;max-width:100%}}
+
+.top .logo{width:38px;height:38px;margin-top:5px}
+.tabs,.tabs button,.btn,.card,.answer-box,.drop{border-radius:8px}
+.drop{background:var(--accent-wash);border-color:var(--accent);padding:22px 16px}
+.answer-text,.ev-text{line-height:1.72;max-width:72ch}
+.ev-title{font-size:15px}.ev-meta{line-height:1.6}
+.ws .card{min-width:0}
+@media(min-width:1000px){.ws{grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:20px}}
